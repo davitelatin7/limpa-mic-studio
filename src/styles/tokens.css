@@ -1,0 +1,67 @@
+:root {
+  /* superfícies — grafite quase preto, em camadas */
+  --bg: #0b0b0d;
+  --surface-1: #111114;
+  --surface-2: #16161a;
+  --surface-3: #1c1c21;
+  --surface-4: #24242a;
+  --line: rgb(255 255 255 / 0.06);
+  --line-2: rgb(255 255 255 / 0.1);
+  --line-3: rgb(255 255 255 / 0.16);
+
+  /* texto */
+  --text: #ececf1;
+  --text-2: #a3a3ad;
+  --text-3: #6d6d78;
+
+  /* acentos */
+  --accent: #b9aef7;
+  --accent-strong: #9f90f2;
+  --accent-ink: #15121f;
+  --accent-soft: rgb(185 174 247 / 0.14);
+  --accent-line: rgb(185 174 247 / 0.35);
+
+  --voice: #b9aef7;
+  --ambient: #d8b679;
+  --ambient-soft: rgb(216 182 121 / 0.14);
+  --original: #5d5d68;
+
+  --rec: #ef5f6b;
+  --rec-soft: rgb(239 95 107 / 0.14);
+  --ok: #6fd1a4;
+  --warn: #e6b55a;
+  --danger: #ef5f6b;
+
+  /* tipografia */
+  --font-sans: 'IBM Plex Sans', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-mono: 'IBM Plex Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --fs-2xs: 0.6875rem;
+  --fs-xs: 0.75rem;
+  --fs-sm: 0.8125rem;
+  --fs-md: 0.875rem;
+  --fs-lg: 1rem;
+  --fs-xl: 1.25rem;
+
+  /* espaçamento (base 4) */
+  --s-1: 4px;
+  --s-2: 8px;
+  --s-3: 12px;
+  --s-4: 16px;
+  --s-5: 20px;
+  --s-6: 24px;
+  --s-8: 32px;
+
+  --r-sm: 6px;
+  --r-md: 10px;
+  --r-lg: 14px;
+
+  --shadow-pop: 0 12px 32px rgb(0 0 0 / 0.45), 0 0 0 1px var(--line-2);
+  --ease: cubic-bezier(0.2, 0.7, 0.2, 1);
+  --dur: 160ms;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --dur: 0ms;
+  }
+}
